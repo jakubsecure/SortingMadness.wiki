@@ -4,6 +4,7 @@ Pozytywne aspekty przebiegu sprintu:
 * punktualność w wypełnianiu zadań
 * obecność code review zminimalizowała obciążenie jednostki odpowiedzialnością za błąd
 * odpowiednio rozplanowana praca i przydzielone zadania
+
 Negatywne aspekty przebiegu sprintu:
 * nieuwzględnienie wszystkich wymogów sprintu na jego początku, wskutek czego deweloper musiał pisać logi do kodu który nie pisał osobiście 
 
